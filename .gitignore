@@ -1,0 +1,9 @@
+runs/
+/data/
+/weights/
+*.pth
+*.pt
+*.log
+__pycache__/
+*.pyc
+events.out.tfevents.*
